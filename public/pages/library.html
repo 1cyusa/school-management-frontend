@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library - School Management System</title>
+    <link rel="stylesheet" href="../css/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen flex flex-col">
+    <nav class="nav-luxury fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="/" class="nav-brand text-2xl font-black">School Management System</a>
+                <div class="hidden md:flex space-x-2">
+                    <a href="/" class="nav-link-luxury">Home</a>
+                    <a href="/about" class="nav-link-luxury">About</a>
+                    <a href="/login" class="btn-black">Login</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="user-profile flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 font-bold"><span id="user-initial">A</span></div>
+                        <span class="text-white/80 text-sm hidden md:block" id="user-name">Admin User</span>
+                    </div>
+                    <button id="logout-btn" class="btn-secondary-luxury text-sm px-4 py-2">Logout</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <aside class="sidebar-luxury fixed left-0 top-0 h-screen w-64 pt-24 p-6 z-40 overflow-y-auto" style="height: 100vh;">
+        <div class="mb-8">
+            <h3 class="text-lg font-bold text-white mb-6">Control Center</h3>
+            <nav class="space-y-2">
+                <a href="/dashboard" class="sidebar-link-luxury"><span class="mr-3">📊</span>Overview</a>
+                <a href="/attendance" class="sidebar-link-luxury"><span class="mr-3">📝</span>Attendance</a>
+                <a href="/grades" class="sidebar-link-luxury"><span class="mr-3">📈</span>Grades</a>
+                <a href="/students" class="sidebar-link-luxury"><span class="mr-3">👥</span>Students</a>
+                <a href="/teachers" class="sidebar-link-luxury"><span class="mr-3">👨‍🏫</span>Teachers</a>
+                <a href="/classes" class="sidebar-link-luxury"><span class="mr-3">🏫</span>Classes</a>
+                <a href="/subjects" class="sidebar-link-luxury"><span class="mr-3">📚</span>Subjects</a>
+                <a href="/schedule" class="sidebar-link-luxury"><span class="mr-3">📅</span>Schedule</a>
+                <a href="/exams" class="sidebar-link-luxury"><span class="mr-3">✍️</span>Exams</a>
+                <a href="/assignments" class="sidebar-link-luxury"><span class="mr-3">📋</span>Assignments</a>
+               
+                <a href="/library" class="sidebar-link-luxury active"><span class="mr-3">📚</span>Library</a>
+               
+                <a href="/announcements" class="sidebar-link-luxury"><span class="mr-3">📢</span>Announcements</a>
+                <a href="/reports" class="sidebar-link-luxury"><span class="mr-3">📊</span>Reports</a>
+                <a href="/notifications" class="sidebar-link-luxury"><span class="mr-3">🔔</span>Notifications</a>
+                <a href="/settings" class="sidebar-link-luxury"><span class="mr-3">⚙️</span>Settings</a>
+            </nav>
+        </div>
+    </aside>
+
+    <main class="dashboard-content ml-64 pt-24 p-6 pb-32 overflow-y-auto flex-1" style="height: 100vh;">
+        <header class="dash-header-luxury mb-8">
+            <div class="flex justify-between items-center">
+                <div><h1 class="text-4xl font-bold text-white mb-2">Library</h1><p class="text-white/80 text-lg">Manage books and circulation</p></div>
+                <button class="btn-luxury px-4 py-2" id="add-book-btn"><span class="mr-2">➕</span>Add Book</button>
+            </div>
+        </header>
+
+        <div class="stats-grid grid md:grid-cols-4 gap-6 mb-8">
+            <div class="stat-card-luxury"><div class="stat-icon">📚</div><div class="stat-content"><h3 class="stat-title">Total Books</h3><p class="stat-value" id="total-books">5,420</p></div></div>
+            <div class="stat-card-luxury"><div class="stat-icon">📖</div><div class="stat-content"><h3 class="stat-title">Issued</h3><p class="stat-value" id="issued-books">342</p></div></div>
+            <div class="stat-card-luxury"><div class="stat-icon">⏰</div><div class="stat-content"><h3 class="stat-title">Overdue</h3><p class="stat-value" id="overdue-books">28</p></div></div>
+            <div class="stat-card-luxury"><div class="stat-icon">✅</div><div class="stat-content"><h3 class="stat-title">Available</h3><p class="stat-value" id="available-books">5,050</p></div></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            <div class="chart-card-luxury">
+                <div class="chart-header"><h3 class="chart-title">Issue Book</h3></div>
+                <form class="space-y-4 p-4">
+                    <div><label class="block text-sm font-medium text-gray-700 mb-1">Student/Staff ID</label><input type="text" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg"></div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-1">Book</label><select class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg"><option>Select Book</option><option>Introduction to Mathematics</option><option>World History Vol. 1</option></select></div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-1">Due Date</label><input type="date" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg"></div>
+                    <button type="button" class="btn-luxury w-full">Issue Book</button>
+                </form>
+            </div>
+            <div class="chart-card-luxury">
+                <div class="chart-header"><h3 class="chart-title">Return Book</h3></div>
+                <form class="space-y-4 p-4">
+                    <div><label class="block text-sm font-medium text-gray-700 mb-1">Book/Issue ID</label><input type="text" class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg"></div>
+                    <div><label class="block text-sm font-medium text-gray-700 mb-1">Condition</label><select class="form-input w-full px-4 py-2 border border-gray-300 rounded-lg"><option>Good</option><option>Damaged</option><option>Lost</option></select></div>
+                    <button type="button" class="btn-luxury w-full">Return Book</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="chart-card-luxury">
+            <div class="chart-header flex justify-between items-center">
+                <h3 class="chart-title">Book Inventory</h3>
+                <input type="text" id="search-input" class="form-input w-64 px-4 py-2 border border-gray-300 rounded-lg" placeholder="Search books...">
+            </div>
+            <div class="overflow-x-auto mt-4">
+                <table class="w-full" id="books-table">
+                    <thead><tr class="bg-gray-100"><th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">ISBN</th><th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">Title</th><th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">Author</th><th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">Category</th><th class="px-4 py-3 text-left text-sm font-semibold text-gray-700">Status</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-luxury text-white py-8 px-6 ml-64"><div class="container mx-auto text-center"><p class="text-white/60 text-sm">&copy; 2026 School Management System. All rights reserved.</p></div></footer>
+    <div class="notification-container fixed top-4 right-4 z-50"></div>
+    <div class="loading-overlay fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 opacity-0 pointer-events-none"><div class="loading-luxury"><div class="spinner-luxury"></div><div class="text-white text-lg mt-4">Loading...</div></div></div>
+    <script src="../js/app.js"></script>
+    <script type="module" src="../js/pages/library.js"></script>
+</body>
+</html>

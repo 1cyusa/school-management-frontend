@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" style="margin: 0; padding: 0;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System - Complete Education Platform</title>
+    <link rel="stylesheet" href="../css/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen" style="margin: 0 !important; padding: 0 !important; background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/image.jpg'); background-size: cover !important; background-position: center !important; background-attachment: fixed !important; min-height: 100vh !important; height: 100%;">
+    <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; margin: 0; padding: 0; background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('/image.jpg'); background-size: cover; background-position: center; z-index: -1;"></div>
+    <!-- Navigation -->
+    <nav class="nav-luxury fixed top-0 left-0 right-0 z-50 w-full" style="background: transparent; box-shadow: none; border-bottom: none; margin: 0; padding: 0;">
+        <div class="w-full px-6 py-4" style="margin: 0;">
+            <div class="flex justify-between items-center">
+                <div class="nav-brand text-2xl font-black" style="color: white;">School Management System</div>
+                <div class="hidden md:flex space-x-2">
+                    <a href="/" class="nav-link-luxury" style="color: white;">Home</a>
+                    <a href="/about" class="nav-link-luxury" style="color: white;">About</a>
+                    <a href="/finance" class="nav-link-luxury" style="color: white;">Finance</a>
+                    <a href="/login" class="btn-black">Login</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-white text-2xl hover:text-gray-300 transition-colors" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">☰</button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-black/50 backdrop-blur-sm border-t border-white/20 px-6 py-4 space-y-3">
+            <a href="/" class="block text-white hover:text-gray-300">Home</a>
+            <a href="/about" class="block text-white hover:text-gray-300">About</a>
+            <a href="/login" class="btn-black inline-block text-center w-full">Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pb-16 px-6" style="padding-top: 120px;">
+        <div class="container mx-auto text-center max-w-6xl pt-32">
+            <div class="animate-fade-in-scale">
+                <div class="inline-block mb-6 px-4 py-2 bg-white/20 backdrop-blur-sm text-white rounded-full text-sm font-semibold">
+                    🏫 Trusted by 500+ Educational Institutions
+                </div>
+                <h1 class="hero-title mb-6" style="color: white;">
+                    School Management System
+                </h1>
+                <p class="hero-subtitle max-w-3xl mx-auto mb-10" style="color: white;">
+                    The all-in-one platform for modern schools. Streamline administration, enhance learning, and connect your educational community with powerful integrated tools.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                    <a href="/register" class="btn-luxury text-xl px-10 py-4 animate-glow">
+                        Start Free Trial
+                    </a>
+                    <a href="/login" class="btn-secondary-luxury text-xl px-10 py-4">
+                        Access Portal
+                    </a>
+                </div>
+                <p class="text-white/70 text-sm mt-6">No credit card required · Free 30-day trial</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-6" style="background: transparent;">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4" style="text-shadow: 0 2px 4px rgba(0,0,0,0.3);">Everything You Need to Run Your School</h2>
+                <p class="text-xl text-white/80 max-w-3xl mx-auto">A comprehensive suite of tools designed to simplify school management and improve educational outcomes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Student Information System</h3>
+                        <p class="text-gray-600 mb-4">Centralize student records, demographics, enrollment history, and academic profiles in one secure location.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Complete academic records</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Attendance tracking</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Health & medical info</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Gradebook & Assessments</h3>
+                        <p class="text-gray-600 mb-4">Create, grade, and track assignments. Generate report cards and transcripts automatically.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Online assignment submission</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Real-time grading</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Custom report cards</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Schedule & Timetable</h3>
+                        <p class="text-gray-600 mb-4">Build class schedules, manage classroom assignments, and coordinate teacher availability.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Visual schedule builder</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Conflict detection</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Room management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Communication Portal</h3>
+                        <p class="text-gray-600 mb-4">Keep parents, teachers, and students connected with messaging, announcements, and notifications.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Parent-teacher messaging</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Bulk announcements</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Event calendars</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Finance & Billing</h3>
+                        <p class="text-gray-600 mb-4">Manage tuition, fees, invoices, and payments with automated billing and financial reporting.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Online payment processing</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Invoice generation</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Financial reports</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-luxury">
+                    <div class="card-glass text-center h-full rounded-xl p-6" style="background: white; border: 1px solid #e5e7eb;">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mx-auto mb-3 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title" style="color: #111827;">Analytics & Insights</h3>
+                        <p class="text-gray-600 mb-4">Gain actionable insights with powerful dashboards, custom reports, and data visualization.</p>
+                        <ul class="text-sm text-gray-500 space-y-2 text-left">
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Performance analytics</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Attendance trends</li>
+                            <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Custom dashboards</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 px-6 bg-gradient-to-r from-primary-600 to-primary-800 text-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-2">Trusted by Schools Worldwide</h2>
+                <p class="text-primary-100">Join thousands of educational institutions</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="stat-card-luxury bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                    <div class="text-4xl font-bold mb-2">50K+</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Students</div>
+                </div>
+                <div class="stat-card-luxury bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                    <div class="text-4xl font-bold mb-2">2K+</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Teachers</div>
+                </div>
+                <div class="stat-card-luxury bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                    <div class="text-4xl font-bold mb-2">500+</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Schools</div>
+                </div>
+                <div class="stat-card-luxury bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+                    <div class="text-4xl font-bold mb-2">99.9%</div>
+                    <div class="text-sm uppercase tracking-wider opacity-80">Uptime</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-20 px-6" style="background: transparent;">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4" style="text-shadow: 0 2px 4px rgba(0,0,0,0.3);">How Our System Works</h2>
+                <p class="text-xl text-white/80">Get started in minutes, not weeks</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center rounded-xl p-8" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <div class="w-16 h-16 bg-white/20 backdrop-blur-sm text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Create Account</h3>
+                    <p class="text-white/80">Sign up with your school details and invite your team. Setup takes less than 5 minutes.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="text-center rounded-xl p-8" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <div class="w-16 h-16 bg-white/20 backdrop-blur-sm text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Import Data</h3>
+                    <p class="text-white/80">Import student and teacher lists, or use our bulk upload tools. We'll help you migrate existing data.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="text-center rounded-xl p-8" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <div class="w-16 h-16 bg-white/20 backdrop-blur-sm text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Start Managing</h3>
+                    <p class="text-white/80">Use all features immediately. No training required - intuitive interface gets you started fast.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Gallery -->
+    <section class="py-16 px-6" style="background: transparent;">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl font-bold text-white mb-2">Trusted by Leading Institutions</h2>
+                <p class="text-white/80">Schools around the world trust our platform</p>
+            </div>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12">
+                <div class="text-gray-400 font-bold text-xl">Lincoln Academy</div>
+                <div class="text-gray-400 font-bold text-xl">Westfield High</div>
+                <div class="text-gray-400 font-bold text-xl">Riverside School</div>
+                <div class="text-gray-400 font-bold text-xl">Oak Valley Prep</div>
+                <div class="text-gray-400 font-bold text-xl">Maple Grove</div>
+                <div class="text-gray-400 font-bold text-xl">Central Public</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-6" style="background: transparent;">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Frequently Asked Questions</h2>
+                <p class="text-xl text-white/80">Got questions? We've got answers</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="rounded-xl p-6" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <h3 class="font-bold text-white mb-2">How long does setup take?</h3>
+                    <p class="text-white/80">Most schools are up and running within a day. Our migration team helps with data import, and you can start using the system immediately.</p>
+                </div>
+                <div class="rounded-xl p-6" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <h3 class="font-bold text-white mb-2">Is my data secure?</h3>
+                    <p class="text-white/80">Absolutely. We use enterprise-grade encryption, comply with FERPA and GDPR, and maintain 99.9% uptime with redundant backups.</p>
+                </div>
+                <div class="rounded-xl p-6" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <h3 class="font-bold text-white mb-2">Can I import from other systems?</h3>
+                    <p class="text-white/80">Yes! We support importing from Excel, CSV, and most major school management systems. Our support team assists with migration.</p>
+                </div>
+                <div class="rounded-xl p-6" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <h3 class="font-bold text-white mb-2">Do you offer training?</h3>
+                    <p class="text-white/80">We provide free onboarding support, video tutorials, and documentation. Plus, our support team is always here to help.</p>
+                </div>
+                <div class="rounded-xl p-6" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                    <h3 class="font-bold text-white mb-2">What about parent access?</h3>
+                    <p class="text-white/80">Parents get their own portal to view grades, attendance, messages, and pay fees. It's included at no extra cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 px-6" style="background: transparent;">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">What Educators Say</h2>
+                <p class="text-xl text-white/80">Hear from schools using our platform</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-luxury">
+                    <div class="testimonial-card bg-white shadow-lg">
+                        <p class="testimonial-quote">"This system transformed our school operations. We save 15+ hours per week on administrative tasks."</p>
+                        <div class="testimonial-author">Sarah Mitchell</div>
+                        <div class="testimonial-role">Principal, Lincoln Academy</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-luxury">
+                    <div class="testimonial-card bg-white shadow-lg">
+                        <p class="testimonial-quote">"The gradebook and reporting features are incredible. finally have real-time visibility into student performance."</p>
+                        <div class="testimonial-author">Michael Chen</div>
+                        <div class="testimonial-role">Math Department Head</div>
+                    </div>
+                </div>
+
+                <div class="testimonial-luxury">
+                    <div class="testimonial-card bg-white shadow-lg">
+                        <p class="testimonial-quote">"Parent communication has never been easier. Our parent portal engagement is at an all-time high."</p>
+                        <div class="testimonial-author">Jennifer Rodriguez</div>
+                        <div class="testimonial-role">School Administrator</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6" style="background: transparent;">
+        <div class="container mx-auto text-center max-w-4xl">
+            <div class="rounded-2xl p-12" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                <h2 class="text-4xl font-bold text-white mb-4">Ready to Transform Your School?</h2>
+                <p class="text-xl text-white/80 mb-8">Start your free 30-day trial today. No credit card required.</p>
+                <div class="flex flex-col sm:flex-row gap-5 justify-center">
+                    <a href="/register" class="btn-luxury text-xl px-10 py-4">Get Started for Free</a>
+                    <a href="/about" class="btn-secondary-luxury text-xl px-10 py-4">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-luxury text-white py-12 px-6" style="margin: 0; padding: 24px 0 0 0;">
+        <div class="w-full px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="nav-brand text-2xl font-black mb-4 text-white">School Management System</div>
+                    <p class="text-white/80 leading-relaxed text-sm">Comprehensive education management platform trusted by schools worldwide. Simplify operations, enhance learning, and connect your community.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Platform</h4>
+                    <ul class="space-y-2 text-sm text-white/80">
+                        <li><a href="/features" class="hover:text-white transition">Features</a></li>
+                        <li><a href="/pricing" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="/security" class="hover:text-white transition">Security</a></li>
+                        <li><a href="/integrations" class="hover:text-white transition">Integrations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm text-white/80">
+                        <li><a href="/documentation" class="hover:text-white transition">Documentation</a></li>
+                        <li><a href="/help" class="hover:text-white transition">Help Center</a></li>
+                        <li><a href="/contact" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="/status" class="hover:text-white transition">System Status</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-white/80">
+                        <li><a href="/about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="/blog" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="/careers" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="/privacy" class="hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center">
+                <p class="text-white/60 text-sm">&copy; 2026 School Management System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Container -->
+    <div class="notification-container fixed top-4 right-4 z-50"></div>
+
+    <!-- Live Chat Widget -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button id="chat-toggle" class="w-14 h-14 bg-black text-white rounded-full shadow-lg flex items-center justify-center text-2xl hover:scale-110 transition-transform">
+            💬
+        </button>
+    </div>
+    <div id="chat-widget" class="fixed bottom-24 right-6 w-80 bg-white rounded-xl shadow-2xl z-50 hidden">
+        <div class="bg-black text-white p-4 rounded-t-xl flex justify-between items-center">
+            <span class="font-bold">Support Chat</span>
+            <button id="chat-close" class="text-white/80 hover:text-white">✕</button>
+        </div>
+        <div class="p-4 h-64 overflow-y-auto">
+            <div class="bg-gray-100 rounded-lg p-3 mb-2 max-w-[80%]">
+                <p class="text-sm text-white">Hello! How can we help you today?</p>
+            </div>
+        </div>
+        <div class="p-4 border-t">
+            <div class="flex gap-2">
+                <input type="text" placeholder="Type a message..." class="flex-1 px-3 py-2 border rounded-lg text-sm">
+                <button class="px-4 py-2 bg-black text-white rounded-lg text-sm">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/app.js"></script>
+    <script type="module" src="../js/pages/landing.js"></script>
+    <style>
+        html, body { margin: 0; padding: 0; min-height: 100vh; height: 100%; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { overflow-x: hidden; }
+    </style>
+</body>
+</html>
+</html>

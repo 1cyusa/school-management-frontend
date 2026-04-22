@@ -1,0 +1,6 @@
+{
+  "watch": ["server.js", "public/js/**/*.js", "public/pages/**/*.html"],
+  "ignore": ["public/css/**/*", "node_modules/**/*", "*.log"],
+  "ext": "js,json,html",
+  "delay": 500
+}

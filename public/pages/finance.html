@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance - School Management System</title>
+    <link rel="stylesheet" href="../css/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="nav-luxury fixed top-0 left-0 right-0 z-50" style="background: linear-gradient(135deg, rgba(17, 17, 17, 0.98) 0%, rgba(31, 41, 55, 0.98) 100%);">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="/" class="nav-brand text-2xl font-black" style="color: white;">School Management System</a>
+                <div class="hidden md:flex space-x-2">
+                    <a href="/" class="nav-link-luxury">Home</a>
+                    <a href="/about" class="nav-link-luxury">About</a>
+                    <a href="/finance" class="nav-link-luxury">Finance</a>
+                    <a href="/login" class="btn-black">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-16 px-6" style="background: linear-gradient(to bottom, #0f172a, #1e293b);">
+        <div class="container mx-auto text-center max-w-4xl">
+            <h1 class="text-5xl md:text-6xl font-black text-white mb-6">School Fees & Payments</h1>
+            <p class="text-xl text-gray-300 mb-10">Simple, transparent tuition and fee structure for all families.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-20 px-6" style="background: linear-gradient(to bottom, #1e293b, #0f172a);">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-4">Tuition Plans</h2>
+                <p class="text-xl text-gray-300">Choose the payment plan that works best for you</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Monthly Plan -->
+                <div class="chart-card-luxury text-center" style="background: white; border-radius: 1rem;">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Monthly</h3>
+                    <div class="text-5xl font-bold text-gray-900 mb-2">$100<span class="text-lg font-normal text-gray-600">/month</span></div>
+                    <p class="text-gray-600 text-sm mb-6">Billed every month</p>
+                    <ul class="text-left text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Full access to all features</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Monthly payment</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Cancel anytime</li>
+                    </ul>
+                    <a href="/register" class="btn-luxury w-full">Get Started</a>
+                </div>
+
+                <!-- Term Plan -->
+                <div class="chart-card-luxury text-center border-2 border-blue-500 relative" style="background: white; border-radius: 1rem;">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full">BEST VALUE</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Term</h3>
+                    <div class="text-5xl font-bold text-gray-900 mb-2">$400<span class="text-lg font-normal text-gray-600">/term</span></div>
+                    <p class="text-gray-600 text-sm mb-6">Save $200 per year</p>
+                    <ul class="text-left text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Full access to all features</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>3 terms per year</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>$200 savings</li>
+                    </ul>
+                    <a href="/register" class="btn-luxury w-full">Get Started</a>
+                </div>
+
+                <!-- Yearly Plan -->
+                <div class="chart-card-luxury text-center" style="background: white; border-radius: 1rem;">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Yearly</h3>
+                    <div class="text-5xl font-bold text-gray-900 mb-2">$1,200<span class="text-lg font-normal text-gray-600">/year</span></div>
+                    <p class="text-gray-600 text-sm mb-6">Save $600 per year</p>
+                    <ul class="text-left text-gray-700 space-y-2 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Full access to all features</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Billed annually</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Maximum savings</li>
+                    </ul>
+                    <a href="/register" class="btn-luxury w-full">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="py-20 px-6" style="background: linear-gradient(to bottom, #0f172a, #1e293b);">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">What's Included</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="flex items-start space-x-4">
+                    <div class="text-2xl">📚</div>
+                    <div><h4 class="font-bold text-white">Academic Access</h4><p class="text-gray-400 text-sm">Full access to learning materials and resources</p></div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="text-2xl">👨‍🏫</div>
+                    <div><h4 class="font-bold text-white">Expert Teachers</h4><p class="text-gray-400 text-sm">Qualified instructors for all subjects</p></div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="text-2xl">🏫</div>
+                    <div><h4 class="font-bold text-white">Facility Use</h4><p class="text-gray-400 text-sm">Access to school facilities and events</p></div>
+                </div>
+                <div class="flex items-start space-x-4">
+                    <div class="text-2xl">📊</div>
+                    <div><h4 class="font-bold text-white">Online Portal</h4><p class="text-gray-400 text-sm">Track grades, attendance, and progress</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-6 bg-white">
+        <div class="container mx-auto max-w-3xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Frequently Asked Questions</h2>
+            </div>
+            <div class="space-y-4">
+                <div class="p-4 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-gray-800">What payment methods do you accept?</h4>
+                    <p class="text-gray-600 text-sm mt-1">We accept credit cards, debit cards, bank transfers, and online payment platforms.</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-gray-800">Can I switch plans later?</h4>
+                    <p class="text-gray-600 text-sm mt-1">Yes, you can upgrade or downgrade your plan at any time with prorated charges.</p>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg">
+                    <h4 class="font-bold text-gray-800">Is there a refund policy?</h4>
+                    <p class="text-gray-600 text-sm mt-1">Yes, we offer full refunds within 30 days of payment for any unused period.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6 bg-gray-900">
+        <div class="container mx-auto text-center max-w-2xl">
+            <h2 class="text-3xl font-bold text-white mb-4">Ready to Enroll?</h2>
+            <p class="text-gray-300 mb-8">Start your journey with us today</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/register" class="btn-luxury px-8 py-3">Register Now</a>
+                <a href="/login" class="btn-secondary-luxury px-8 py-3">Login</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-luxury py-12 px-6">
+        <div class="container mx-auto text-center">
+            <p class="text-white/60 text-sm">&copy; 2026 School Management System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System - Login</title>
+    <link rel="stylesheet" href="../css/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Luxury Navigation -->
+    <nav class="nav-luxury fixed top-0 left-0 right-0 z-50" style="background: linear-gradient(135deg, rgba(17, 17, 17, 0.98) 0%, rgba(31, 41, 55, 0.98) 100%);">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                 <a href="/" class="nav-brand text-2xl font-black" style="color: white;">School Management System</a>
+                <div class="hidden md:flex space-x-2">
+                    <a href="/" class="nav-link-luxury">Home</a>
+                    <a href="/about" class="nav-link-luxury">About</a>
+                    <a href="/finance" class="nav-link-luxury">Finance</a>
+                    <a href="/login" class="btn-black">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <main class="flex-grow flex items-center justify-center pt-24 pb-16 px-6">
+        <div class="w-full max-w-md animate-fade-in-scale">
+            <!-- Login Card -->
+            <div class="card-glass text-center mb-8">
+                <div class="mb-8">
+                    <div class="text-6xl mb-4 animate-float">🔐</div>
+                     <h1 class="text-3xl font-bold text-gray-800 mb-2">Welcome Back</h1>
+                     <p class="text-gray-600">Sign in to your School Management System account</p>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" class="form-luxury">
+                    <div class="form-group">
+                        <input type="email" id="email" class="form-input" placeholder=" " required>
+                        <label for="email" class="form-label">Email Address</label>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" id="password" class="form-input" placeholder=" " required>
+                        <label for="password" class="form-label">Password</label>
+                    </div>
+
+                    <div class="flex items-center justify-between mb-6">
+                        <label class="flex items-center">
+                            <input type="checkbox" id="remember-me" class="mr-2 rounded">
+                            <span class="text-sm text-gray-600">Remember me</span>
+                        </label>
+                        <a href="/forgot-password" class="text-sm text-gray-600 hover:text-black transition-colors">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" id="login-submit" class="btn-luxury w-full text-lg py-4 mb-6">
+                        Access Portal
+                    </button>
+                </form>
+
+                <!-- Register Link -->
+                <div class="text-center">
+                    <p class="text-gray-600 text-sm mb-4">If you don't have an account, create one</p>
+                    <a href="/register" class="btn-secondary-luxury text-sm px-6 py-2 inline-block">
+                        Create Your Account
+                    </a>
+                </div>
+            </div>
+
+            <!-- Features Preview -->
+            <div class="grid grid-cols-3 gap-4 text-center">
+                <div class="bg-gray-100 rounded-xl p-4 hover:bg-gray-200 transition-all cursor-pointer">
+                    <div class="text-2xl mb-2">📊</div>
+                    <div class="text-xs text-gray-700">Analytics</div>
+                </div>
+                <div class="bg-gray-100 rounded-xl p-4 hover:bg-gray-200 transition-all cursor-pointer">
+                    <div class="text-2xl mb-2">📚</div>
+                    <div class="text-xs text-gray-700">Resources</div>
+                </div>
+                <div class="bg-gray-100 rounded-xl p-4 hover:bg-gray-200 transition-all cursor-pointer">
+                    <div class="text-2xl mb-2">👥</div>
+                    <div class="text-xs text-gray-700">Community</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<!-- Luxury Footer -->
+    <footer class="footer-luxury py-12 px-6">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center space-x-8 mb-4">
+                <a href="#" class="hover:text-white transition-colors text-sm">Privacy</a>
+                <a href="#" class="hover:text-white transition-colors text-sm">Terms</a>
+                <a href="#" class="hover:text-white transition-colors text-sm">Support</a>
+            </div>
+             <p class="text-sm">&copy; 2026 School Management System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Notification Container -->
+    <div class="notification-container fixed top-4 right-4 z-50"></div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay fixed inset-0 bg-black/30 backdrop-blur-sm flex items-center justify-center z-50 opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="loading-luxury">
+            <div class="spinner-luxury"></div>
+            <div class="text-gray-800 text-lg mt-4">Authenticating...</div>
+        </div>
+    </div>
+
+    <script src="../js/app.js"></script>
+    <script type="module" src="../js/pages/login.js"></script>
+</body>
+</html>
